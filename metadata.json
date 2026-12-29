@@ -1,0 +1,6 @@
+{
+  "name": "Your Hardware Shop",
+  "description": "Plain HTML, CSS, and vanilla JavaScript hardware shop website ready for GitHub Pages.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
